@@ -1,0 +1,1 @@
+The sellers of these Esp32 S3 12819T have no real knowledge of the amount of PSRAM are on these units.  I purchased the module with 16mb of flash and 8mb of PSRAM, but received a unit with 16mb PSRAM.  I included a script to test for the amount of flash and PSRAM, that is on your module.

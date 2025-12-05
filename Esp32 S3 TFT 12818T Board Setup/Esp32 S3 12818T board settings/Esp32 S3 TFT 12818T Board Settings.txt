@@ -1,0 +1,19 @@
+
+/*
+ * Board Configuration for Generic ESP32-S3-N16R16 2.8" Round Display
+ * -------------------------------------------------------------
+ * Board:              ESP32S3 Dev Module
+ * Flash Size:         16MB (128Mb)
+ * PSRAM:              Enable, OPI PSRAM
+ * Partition Scheme:   16MB Flash (3MB App/9.9MB FATFS)
+ * USB CDC On Boot:    Enabled
+ * CPU Frequency:      240 MHz
+ * -------------------------------------------------------------
+ * Buttons:            Middle=EN/RST:  Push middle button for a second, the let it go, when Arduino output says "Connecting..", 
+ *		       While uploading Sketch.  The buttons on either side buttons are user programable 1 & 3.
+
+ * Erase Flash	       Before Sketch Uploads: Select Enabled just this one time. Found under 'tools' in the Arduino IDE.
+ *                     This ensures any corruption, or garbage stored on the board, from using the wrong board settings,
+ *                     from previous failed uploads is wiped clean.  This includes the psram memory settings.
+ *		       Select only one time, and disable, after using correct board settings, after using making a successful upload.
+*/
